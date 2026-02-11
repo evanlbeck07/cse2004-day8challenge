@@ -1,0 +1,81 @@
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:10px;
+}
+
+main {
+  display: flex;
+  gap: 1rem;
+}
+
+section {
+  flex-grow: 1;
+}
+
+aside {
+  max-width: 300px; /* or whatever size you want */
+}
+
+footer {
+  width: 100%;
+}
+
+img {
+  width: 90%;
+}
+
+#herding {
+  width: 60%;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+header {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+span:hover {
+  font-weight: 500;
+}
+
+a:hover {
+  color: rgba(128, 128, 128, 0.534);
+}
+
+nav a {
+  color: #475569;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+section, aside {
+  border: 1px solid #e6e9ef;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(16,24,40,.1);
+  padding: 1rem;
+  background: #ffffff;
+}
+
+img {
+  border-radius: 8px;
+  border: 2px solid #e6e9ef;
+  box-shadow: 0 6px 12px rgba(16,24,40,0.1);
+}
+
+footer {
+  color: #475569;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-top: 1px solid #e6e9ef;
+  padding-top: 0.75rem;
+}
